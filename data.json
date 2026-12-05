@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:16:10.945300+00:00",
-  "generated_at_hkt": "2026-12-05 05:16 HKT",
+  "generated_at": "2026-12-05T02:57:41.271208+00:00",
+  "generated_at_hkt": "2026-12-05 10:57 HKT",
   "indices": {
     "HK": {
       "label": "Hong Kong",
@@ -8,14 +8,14 @@
       "primary": {
         "name": "HSI",
         "ticker": "^HSI",
-        "close": 22536.62,
-        "pct_change": -0.56,
-        "volume_fmt": "HK$2.5B"
+        "close": 22272.52,
+        "pct_change": -1.17,
+        "volume_fmt": "HK$3.4B"
       },
       "secondary": {
         "name": "HSCEI",
         "ticker": "^HSCE",
-        "close": 7532.38,
+        "close": 7459.12,
         "pct_change": -0.97,
         "volume_fmt": "HK$0.0B"
       },
@@ -23,7 +23,8 @@
         22902.43,
         22800.89,
         22663.35,
-        22536.62
+        22536.62,
+        22272.52
       ]
     },
     "CN": {
@@ -39,8 +40,8 @@
       "secondary": {
         "name": "SSE Composite",
         "ticker": "000001.SS",
-        "close": NaN,
-        "pct_change": NaN,
+        "close": 3618.69,
+        "pct_change": -1.24,
         "volume_fmt": "¥0.0T"
       },
       "sparkline": [
@@ -53,15 +54,15 @@
       "primary": {
         "name": "KOSPI",
         "ticker": "^KS11",
-        "close": NaN,
-        "pct_change": NaN,
+        "close": 5241.55,
+        "pct_change": -5.01,
         "volume_fmt": "₩0.0T"
       },
       "secondary": {
         "name": "KOSDAQ",
         "ticker": "^KQ11",
-        "close": NaN,
-        "pct_change": NaN,
+        "close": 711.39,
+        "pct_change": -5.92,
         "volume_fmt": "₩0.0T"
       },
       "sparkline": [
@@ -69,7 +70,7 @@
         5284.58,
         5348.86,
         5518.27,
-        NaN
+        5241.55
       ]
     },
     "JP": {
@@ -78,8 +79,8 @@
       "primary": {
         "name": "Nikkei 225",
         "ticker": "^N225",
-        "close": 61609.9,
-        "pct_change": 1.61,
+        "close": 59944.73,
+        "pct_change": -2.7,
         "volume_fmt": "¥0.0T"
       },
       "secondary": {
@@ -93,7 +94,8 @@
         60070.75,
         60355.85,
         60632.73,
-        61609.9
+        61609.9,
+        59944.73
       ]
     },
     "US": {
@@ -104,14 +106,14 @@
         "ticker": "^GSPC",
         "close": 7297.07,
         "pct_change": -1.47,
-        "volume_fmt": "$3.1B"
+        "volume_fmt": "$3.2B"
       },
       "secondary": {
         "name": "NASDAQ",
         "ticker": "^IXIC",
         "close": 24186.78,
         "pct_change": -2.37,
-        "volume_fmt": "$7.5B"
+        "volume_fmt": "$7.7B"
       },
       "tertiary": {
         "name": "Dow Jones",
@@ -163,14 +165,14 @@
     "Biotech": {
       "anchor": "XBI",
       "markets": "US/HK/KR",
-      "close": 164.46,
-      "pct_change": -0.1
+      "close": 164.49,
+      "pct_change": -0.08
     },
     "Financials": {
       "anchor": "XLF",
       "markets": "US/HK/KR",
-      "close": 56.44,
-      "pct_change": -0.28
+      "close": 56.45,
+      "pct_change": -0.27
     },
     "Defence": {
       "anchor": "ITA",
@@ -182,33 +184,125 @@
   "fx": {
     "USD/HKD": {
       "rate": 7.83,
-      "pct_change": -0.01
+      "pct_change": 0.01
     },
     "USD/CNY": {
       "rate": 6.65,
-      "pct_change": -0.09
+      "pct_change": -0.08
     },
     "USD/KRW": {
-      "rate": 1317.43,
-      "pct_change": -0.61
+      "rate": 1316.39,
+      "pct_change": -0.69
     },
     "USD/JPY": {
-      "rate": 160.66,
-      "pct_change": 0.05
+      "rate": 160.93,
+      "pct_change": 0.22
     },
     "EUR/USD": {
       "rate": 1.08,
-      "pct_change": -0.11
+      "pct_change": -0.29
     },
     "DXY": {
-      "rate": 104.92,
-      "pct_change": -0.11
+      "rate": 104.9,
+      "pct_change": -0.14
     }
   },
   "movers": {
     "HK": {
-      "gainers": [],
-      "losers": [],
+      "gainers": [
+        {
+          "ticker": "0939.HK",
+          "close": 10.04,
+          "pct_change": 1.26,
+          "volume": 302799570,
+          "volume_fmt": "HK$303M",
+          "longName": "China Construction Bank Corporation",
+          "industry": "Banks - Diversified"
+        },
+        {
+          "ticker": "1038.HK",
+          "close": 73.65,
+          "pct_change": 0.89,
+          "volume": 1754911,
+          "volume_fmt": "HK$2M",
+          "longName": "CK Infrastructure Holdings Limited",
+          "industry": "Utilities - Regulated Electric"
+        },
+        {
+          "ticker": "0002.HK",
+          "close": 78.85,
+          "pct_change": 0.57,
+          "volume": 5994520,
+          "volume_fmt": "HK$6M",
+          "longName": "CLP Holdings Limited",
+          "industry": "Utilities - Regulated Electric"
+        },
+        {
+          "ticker": "2020.HK",
+          "close": 80.65,
+          "pct_change": 0.25,
+          "volume": 8858072,
+          "volume_fmt": "HK$9M",
+          "longName": "ANTA Sports Products Limited",
+          "industry": "Leisure"
+        },
+        {
+          "ticker": "0762.HK",
+          "close": 5.3,
+          "pct_change": 0.19,
+          "volume": 52262843,
+          "volume_fmt": "HK$52M",
+          "longName": "China Unicom (Hong Kong) Limited",
+          "industry": "Telecom Services"
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "9961.HK",
+          "close": 309.6,
+          "pct_change": -3.55,
+          "volume": 9672980,
+          "volume_fmt": "HK$10M",
+          "longName": "Trip.com Group Limited",
+          "industry": "Travel Services"
+        },
+        {
+          "ticker": "2269.HK",
+          "close": 44.82,
+          "pct_change": -3.45,
+          "volume": 29220773,
+          "volume_fmt": "HK$29M",
+          "longName": "WuXi Biologics (Cayman) Inc.",
+          "industry": "Biotechnology"
+        },
+        {
+          "ticker": "6098.HK",
+          "close": 4.64,
+          "pct_change": -3.23,
+          "volume": 9631395,
+          "volume_fmt": "HK$10M",
+          "longName": "Country Garden Services Holdings Company Limited",
+          "industry": "Real Estate Services"
+        },
+        {
+          "ticker": "9988.HK",
+          "close": 83.75,
+          "pct_change": -2.84,
+          "volume": 87304518,
+          "volume_fmt": "HK$87M",
+          "longName": "Alibaba Group Holding Limited",
+          "industry": "Internet Retail"
+        },
+        {
+          "ticker": "0005.HK",
+          "close": 129.2,
+          "pct_change": -2.27,
+          "volume": 24004316,
+          "volume_fmt": "HK$24M",
+          "longName": "HSBC Holdings plc",
+          "industry": "Banks - Diversified"
+        }
+      ],
       "is_friday_fallback": true,
       "screener_note": "Last trading day data  (Fri fallback)"
     },
@@ -218,8 +312,8 @@
           "ticker": "FTNT",
           "close": 178.25,
           "pct_change": 8.31,
-          "volume": 9488784,
-          "volume_fmt": "$9M",
+          "volume": 9773600,
+          "volume_fmt": "$10M",
           "longName": "Fortinet, Inc.",
           "industry": "Software - Infrastructure"
         },
@@ -227,7 +321,7 @@
           "ticker": "SNOW",
           "close": 293.19,
           "pct_change": 3.38,
-          "volume": 7256499,
+          "volume": 7273700,
           "volume_fmt": "$7M",
           "longName": "Snowflake Inc.",
           "industry": "Software - Application"
@@ -236,26 +330,26 @@
           "ticker": "ACN",
           "close": 256.63,
           "pct_change": 2.78,
-          "volume": 5650029,
+          "volume": 5713500,
           "volume_fmt": "$6M",
           "longName": "Accenture plc",
           "industry": "Information Technology Services"
         },
         {
           "ticker": "LLY",
-          "close": 1423.49,
-          "pct_change": 2.34,
-          "volume": 2907420,
+          "close": 1424.07,
+          "pct_change": 2.38,
+          "volume": 2974700,
           "volume_fmt": "$3M",
           "longName": "Eli Lilly and Company",
           "industry": "Drug Manufacturers - General"
         },
         {
           "ticker": "PFE",
-          "close": 28.85,
-          "pct_change": 1.87,
-          "volume": 31491801,
-          "volume_fmt": "$31M",
+          "close": 28.86,
+          "pct_change": 1.91,
+          "volume": 32206800,
+          "volume_fmt": "$32M",
           "longName": "Pfizer Inc.",
           "industry": "Drug Manufacturers - General"
         }
@@ -265,17 +359,17 @@
           "ticker": "ARM",
           "close": 161.39,
           "pct_change": -10.15,
-          "volume": 8554172,
+          "volume": 8618600,
           "volume_fmt": "$9M",
           "longName": "Arm Holdings plc",
           "industry": "Semiconductors"
         },
         {
           "ticker": "ORCL",
-          "close": 97.43,
-          "pct_change": -9.53,
-          "volume": 55795718,
-          "volume_fmt": "$56M",
+          "close": 97.52,
+          "pct_change": -9.44,
+          "volume": 56511500,
+          "volume_fmt": "$57M",
           "longName": "Oracle Corporation",
           "industry": "Software - Infrastructure"
         },
@@ -283,8 +377,8 @@
           "ticker": "AMD",
           "close": 451.14,
           "pct_change": -8.01,
-          "volume": 34271199,
-          "volume_fmt": "$34M",
+          "volume": 34571500,
+          "volume_fmt": "$35M",
           "longName": "Advanced Micro Devices, Inc.",
           "industry": "Semiconductors"
         },
@@ -292,8 +386,8 @@
           "ticker": "AVGO",
           "close": 317.18,
           "pct_change": -7.82,
-          "volume": 26942034,
-          "volume_fmt": "$27M",
+          "volume": 28200900,
+          "volume_fmt": "$28M",
           "longName": "Broadcom Inc.",
           "industry": "Semiconductors"
         },
@@ -301,8 +395,8 @@
           "ticker": "NVDA",
           "close": 138.81,
           "pct_change": -7.81,
-          "volume": 328904954,
-          "volume_fmt": "$329M",
+          "volume": 341870600,
+          "volume_fmt": "$342M",
           "longName": "NVIDIA Corporation",
           "industry": "Semiconductors"
         }
@@ -313,101 +407,101 @@
   },
   "news": [
     {
-      "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
-      "url": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540?.tsrc=rss",
+      "title": "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
+      "url": "https://247wallst.com/investing/2026/12/04/warren-buffett-said-i-was-wrong-about-ibm-and-sold-every-share-a-72-year-old-who-kept-her-1000-shares-just-watched-them-jump-9-in-a-day-and-she-has-collected-85000-in-dividends/?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-05 10:47 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-05 05:03 HKT",
+      "published_hkt": "2026-12-05 10:27 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock",
-      "url": "https://www.fool.com/investing/2026/12/04/3-ways-to-invest-in-ai-chips-without-buying-nvidia-stock/?.tsrc=rss",
+      "title": "Is Guardant Health Stock Paying You Enough For The Swings?",
+      "url": "https://www.trefis.com/stock/gh/articles/631297/is-guardant-health-stock-paying-you-enough-for-the-swings/2026-12-04?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-05 10:20 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-05 10:17 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-05 05:00 HKT",
+      "published_hkt": "2026-12-05 10:15 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "1 Reason to Buy Spotify Stock",
-      "url": "https://www.fool.com/investing/2026/12/04/1-reason-to-buy-spotify-stock/?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-05 04:55 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "5 Top AI Semiconductor Stocks to Buy for 2027",
-      "url": "https://www.fool.com/investing/2026/12/04/5-top-ai-semiconductor-stocks-to-buy-for-2027/?.tsrc=rss",
+      "title": "The $25,000 Social Security Income Limit That Could Cost You",
+      "url": "https://www.fool.com/retirement/2026/12/04/the-25000-social-security-income-limit-that-could-cost-you/?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-05 04:26 HKT",
+      "published_hkt": "2026-12-05 09:49 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-tumbles-fresh-filing-201539990.html?.tsrc=rss",
+      "title": "Nvidia delays quarterly report over Huang’s affair",
+      "url": "https://uk.finance.yahoo.com/news/nvidia-delays-quarterly-report-over-013449566.html?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-05 04:15 HKT",
+      "published_hkt": "2026-12-05 09:34 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "The Santa Claus Rally Is Real, Sort of. Here's What the Pattern Actually Tells You.",
-      "url": "https://www.fool.com/investing/2026/12/04/the-santa-claus-rally-is-real-sort-of-here-s-what-the-pattern-actually-tells-you/?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-05 04:09 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Beijing-Linked Tech Distributor Reportedly Emerges As Key Nvidia Partner",
-      "url": "https://stocktwits.com/news-articles/markets/equity/beijing-linked-tech-distributor-reportedly-emerges-as-key-nvidia-partner/cN5IIHAR9sj?.tsrc=rss",
+      "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-05 04:08 HKT",
+      "published_hkt": "2026-12-05 09:34 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
-      "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-05 04:05 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Up 29.5%, Here's What It Would Take for SCHD to Crush the S&P 500 Again in 2027",
-      "url": "https://www.fool.com/investing/2026/12/04/up-29-5-here-s-what-it-would-take-for-schd-to-crush-the-s-and-p-500-again-in-2027/?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-05 04:05 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Autocallable ETFs: 15% Yields, But What's the Catch?",
-      "url": "https://finance.yahoo.com/markets/options/articles/autocallable-etfs-15-yields-whats-195600723.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-05 03:56 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Nvidia's Delayed 10-Q Adds to Anxiety",
-      "url": "https://finance.yahoo.com/video/nvidias-delayed-10-q-adds-194509661.html?.tsrc=rss",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sec-filing-nvidia-faults-own-012908626.html?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-05 03:45 HKT",
+      "published_hkt": "2026-12-05 09:29 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "10 Stocks that Insiders Are Buying Right Now",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/10-stocks-insiders-buying-now-193616996.html?.tsrc=rss",
+      "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
+      "url": "https://www.thestreet.com/investing/stocks/citigroup-2027-sp-500-target-fed-pivot?.tsrc=rss",
       "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-05 03:36 HKT",
+      "published_hkt": "2026-12-05 09:03 HKT",
       "label": "US Markets"
     },
     {
-      "title": "Prediction: Walmart Will Beat the S&P 500 for the Fourth Consecutive Year in 2027",
-      "url": "https://www.fool.com/investing/2026/12/04/prediction-walmart-will-beat-the-s-and-p-500-for-the-fourth-consecutive-year-in-2027/?.tsrc=rss",
+      "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+      "url": "https://finance.yahoo.com/video/buffett-investor-poured-billions-big-000922626.html?.tsrc=rss",
       "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-05 03:30 HKT",
+      "published_hkt": "2026-12-05 08:09 HKT",
       "label": "US Markets"
     },
     {
-      "title": "5 Stocks that Insiders Are Buying Right Now",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-insiders-buying-now-192027504.html?.tsrc=rss",
+      "title": "Buying SPY At Once Won 38 Of 47 Dips",
+      "url": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss",
       "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-05 03:20 HKT",
+      "published_hkt": "2026-12-05 07:36 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving.",
+      "url": "https://finance.yahoo.com/m/16379c55-d02a-3fb9-9295-add8a5e9be6b/cheniere-energy-and-roivant.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-05 07:04 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-05 06:58 HKT",
       "label": "US Markets"
     },
     {
