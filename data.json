@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T19:18:33.039870+00:00",
-  "generated_at_hkt": "2026-12-25 03:18 HKT",
+  "generated_at": "2026-12-24T23:38:33.296040+00:00",
+  "generated_at_hkt": "2026-12-25 07:38 HKT",
   "indices": {
     "HK": {
       "label": "Hong Kong",
@@ -111,7 +111,7 @@
         "ticker": "^IXIC",
         "close": 25187.15,
         "pct_change": 0.63,
-        "volume_fmt": "$6.0B"
+        "volume_fmt": "$6.2B"
       },
       "tertiary": {
         "name": "Dow Jones",
@@ -182,23 +182,23 @@
   "fx": {
     "USD/HKD": {
       "rate": 7.84,
-      "pct_change": 0.05
+      "pct_change": 0.04
     },
     "USD/CNY": {
       "rate": 6.67,
       "pct_change": -0.54
     },
     "USD/KRW": {
-      "rate": 1333.02,
+      "rate": 1332.98,
       "pct_change": -0.25
     },
     "USD/JPY": {
-      "rate": 161.9,
-      "pct_change": 0.18
+      "rate": 161.93,
+      "pct_change": 0.2
     },
     "EUR/USD": {
       "rate": 1.07,
-      "pct_change": 0.09
+      "pct_change": -0.03
     },
     "DXY": {
       "rate": 106.06,
@@ -207,8 +207,100 @@
   },
   "movers": {
     "HK": {
-      "gainers": [],
-      "losers": [],
+      "gainers": [
+        {
+          "ticker": "9999.HK",
+          "close": 176.0,
+          "pct_change": 5.14,
+          "volume": 7803731,
+          "volume_fmt": "HK$8M",
+          "longName": "NetEase, Inc.",
+          "industry": "Electronic Gaming & Multimedia"
+        },
+        {
+          "ticker": "0700.HK",
+          "close": 360.6,
+          "pct_change": 4.64,
+          "volume": 39753549,
+          "volume_fmt": "HK$40M",
+          "longName": "Tencent Holdings Limited",
+          "industry": "Internet Content & Information"
+        },
+        {
+          "ticker": "3690.HK",
+          "close": 70.95,
+          "pct_change": 3.8,
+          "volume": 39631214,
+          "volume_fmt": "HK$40M",
+          "longName": "Meituan",
+          "industry": "Internet Retail"
+        },
+        {
+          "ticker": "9618.HK",
+          "close": 107.0,
+          "pct_change": 2.98,
+          "volume": 8315071,
+          "volume_fmt": "HK$8M",
+          "longName": "JD.com, Inc.",
+          "industry": "Internet Retail"
+        },
+        {
+          "ticker": "9988.HK",
+          "close": 83.85,
+          "pct_change": 2.88,
+          "volume": 62261522,
+          "volume_fmt": "HK$62M",
+          "longName": "Alibaba Group Holding Limited",
+          "industry": "Internet Retail"
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "0027.HK",
+          "close": 30.8,
+          "pct_change": -1.41,
+          "volume": 5930839,
+          "volume_fmt": "HK$6M",
+          "longName": "Galaxy Entertainment Group Limited",
+          "industry": "Resorts & Casinos"
+        },
+        {
+          "ticker": "0002.HK",
+          "close": 76.55,
+          "pct_change": -0.33,
+          "volume": 2411832,
+          "volume_fmt": "HK$2M",
+          "longName": "CLP Holdings Limited",
+          "industry": "Utilities - Regulated Electric"
+        },
+        {
+          "ticker": "1177.HK",
+          "close": 6.33,
+          "pct_change": 0.16,
+          "volume": 51431708,
+          "volume_fmt": "HK$51M",
+          "longName": "Sino Biopharmaceutical Limited",
+          "industry": "Biotechnology"
+        },
+        {
+          "ticker": "2020.HK",
+          "close": 79.25,
+          "pct_change": 0.19,
+          "volume": 4662417,
+          "volume_fmt": "HK$5M",
+          "longName": "ANTA Sports Products Limited",
+          "industry": "Leisure"
+        },
+        {
+          "ticker": "2269.HK",
+          "close": 50.65,
+          "pct_change": 0.2,
+          "volume": 23054682,
+          "volume_fmt": "HK$23M",
+          "longName": "WuXi Biologics (Cayman) Inc.",
+          "industry": "Biotechnology"
+        }
+      ],
       "is_friday_fallback": false,
       "screener_note": "Last trading day data"
     },
@@ -218,7 +310,7 @@
           "ticker": "COIN",
           "close": 101.72,
           "pct_change": 3.55,
-          "volume": 5819683,
+          "volume": 5863513,
           "volume_fmt": "$6M",
           "longName": "Coinbase Global, Inc.",
           "industry": "Financial Data & Stock Exchanges"
@@ -227,7 +319,7 @@
           "ticker": "NOW",
           "close": 80.26,
           "pct_change": 2.79,
-          "volume": 6777561,
+          "volume": 6882609,
           "volume_fmt": "$7M",
           "longName": "ServiceNow, Inc.",
           "industry": "Software - Application"
@@ -236,7 +328,7 @@
           "ticker": "ADBE",
           "close": 209.3,
           "pct_change": 2.07,
-          "volume": 2125787,
+          "volume": 2193980,
           "volume_fmt": "$2M",
           "longName": "Adobe Inc.",
           "industry": "Software - Application"
@@ -245,7 +337,7 @@
           "ticker": "ORCL",
           "close": 120.04,
           "pct_change": 1.88,
-          "volume": 8721062,
+          "volume": 9224696,
           "volume_fmt": "$9M",
           "longName": "Oracle Corporation",
           "industry": "Software - Infrastructure"
@@ -254,7 +346,7 @@
           "ticker": "SNOW",
           "close": 298.45,
           "pct_change": 1.88,
-          "volume": 1347536,
+          "volume": 1353066,
           "volume_fmt": "$1M",
           "longName": "Snowflake Inc.",
           "industry": "Software - Application"
@@ -265,7 +357,7 @@
           "ticker": "MRVL",
           "close": 160.61,
           "pct_change": -2.41,
-          "volume": 7363623,
+          "volume": 7486107,
           "volume_fmt": "$7M",
           "longName": "Marvell Technology, Inc.",
           "industry": "Semiconductors"
@@ -274,8 +366,8 @@
           "ticker": "INTC",
           "close": 57.07,
           "pct_change": -1.6,
-          "volume": 39201122,
-          "volume_fmt": "$39M",
+          "volume": 39582188,
+          "volume_fmt": "$40M",
           "longName": "Intel Corporation",
           "industry": "Semiconductors"
         },
@@ -283,7 +375,7 @@
           "ticker": "AMAT",
           "close": 297.52,
           "pct_change": -1.52,
-          "volume": 2464650,
+          "volume": 2477731,
           "volume_fmt": "$2M",
           "longName": "Applied Materials, Inc.",
           "industry": "Semiconductor Equipment & Materials"
@@ -292,7 +384,7 @@
           "ticker": "ARM",
           "close": 184.79,
           "pct_change": -1.5,
-          "volume": 2004284,
+          "volume": 2016601,
           "volume_fmt": "$2M",
           "longName": "Arm Holdings plc",
           "industry": "Semiconductors"
@@ -301,8 +393,8 @@
           "ticker": "ASML",
           "close": 1344.54,
           "pct_change": -1.5,
-          "volume": 596805,
-          "volume_fmt": "596,805",
+          "volume": 676226,
+          "volume_fmt": "676,226",
           "longName": "ASML Holding N.V.",
           "industry": "Semiconductor Equipment & Materials"
         }
@@ -313,102 +405,102 @@
   },
   "news": [
     {
-      "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
-      "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-alphabet-why-micron-cheapest-artificial-intelligence-ai-chip-stock-right-now/?.tsrc=rss",
+      "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 03:05 HKT",
+      "published_hkt": "2026-12-25 07:27 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "Stocks Climb in Shortened Session as Markets Continue Year-End Rally",
-      "url": "https://www.ibtimes.com/us-stocks-rise-china-trade-truce-extension-3811286?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 03:02 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 02:45 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-      "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 02:37 HKT",
+      "published_hkt": "2026-12-25 06:24 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-      "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html?.tsrc=rss",
+      "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+      "url": "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 02:35 HKT",
+      "published_hkt": "2026-12-25 06:20 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 02:35 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-      "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html?.tsrc=rss",
+      "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 02:33 HKT",
+      "published_hkt": "2026-12-25 06:17 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
-      "url": "https://247wallst.com/investing/2026/12/24/healthcare-stocks-are-beating-tech-in-2026-after-trailing-by-43-points-in-june/?.tsrc=rss",
+      "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 06:15 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 06:15 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "BlackRock (BLK) Outperforms Broader Market: What You Need to Know",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-outperforms-broader-market-221503310.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 06:15 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Garmin (GRMN) Laps the Stock Market: Here's Why",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/garmin-grmn-laps-stock-market-221503715.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 06:15 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Halliburton (HAL) Outperforms Broader Market: What You Need to Know",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hal-outperforms-broader-market-221503105.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 06:15 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Dow Inc. (DOW) Laps the Stock Market: Here's Why",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-inc-dow-laps-stock-221503815.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 06:15 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Pacific Biosciences of California (PACB) Laps the Stock Market: Here's Why",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/pacific-biosciences-california-pacb-laps-221502293.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 06:15 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-astrazeneca-azn-outpaced-stock-221502222.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 06:15 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+      "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 02:32 HKT",
+      "published_hkt": "2026-12-25 05:20 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
-      "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html?.tsrc=rss",
+      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+      "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 02:29 HKT",
+      "published_hkt": "2026-12-25 05:20 HKT",
       "label": "Semiconductors"
-    },
-    {
-      "title": "With a year-end rally in sight, what's in store for markets this January?",
-      "url": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 02:19 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
-      "url": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 02:11 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "What Next For Coherent Stock After The Jump?",
-      "url": "https://www.trefis.com/stock/cohr/articles/638319/what-next-for-coherent-stock-after-the-jump/2026-12-24?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 01:55 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "S&P 500 Extends Winning Streak as Tech Stocks Fuel Year-End Rally",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-extends-winning-streak-173759781.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 01:37 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
-      "url": "https://www.trefis.com/stock/iusv/articles/638338/ishares-value-etf-iusv-over-10-years-what-100-000-became/2026-12-24?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 01:00 HKT",
-      "label": "US Markets"
     },
     {
       "title": "〈港股盤後〉大盤開低走高 恒指升0.46% 機器人概念與應用軟體強勢領跑",
