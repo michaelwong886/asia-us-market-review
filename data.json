@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T23:38:33.296040+00:00",
-  "generated_at_hkt": "2026-12-25 07:38 HKT",
+  "generated_at": "2026-12-25T07:26:44.967399+00:00",
+  "generated_at_hkt": "2026-12-25 15:26 HKT",
   "indices": {
     "HK": {
       "label": "Hong Kong",
@@ -8,22 +8,23 @@
       "primary": {
         "name": "HSI",
         "ticker": "^HSI",
-        "close": 22593.49,
-        "pct_change": 1.63,
-        "volume_fmt": "HK$2.6B"
+        "close": 22697.41,
+        "pct_change": 0.46,
+        "volume_fmt": "HK$1.3B"
       },
       "secondary": {
         "name": "HSCEI",
         "ticker": "^HSCE",
-        "close": 7706.27,
-        "pct_change": 1.65,
+        "close": 7748.94,
+        "pct_change": 0.55,
         "volume_fmt": "HK$0.0B"
       },
       "sparkline": [
         22006.64,
         22214.8,
         22230.68,
-        22593.49
+        22593.49,
+        22697.41
       ]
     },
     "CN": {
@@ -32,19 +33,19 @@
       "primary": {
         "name": "CSI 300",
         "ticker": "000300.SS",
-        "close": 3929.5,
+        "close": 3902.84,
         "pct_change": null,
         "volume_fmt": "¥0.0T"
       },
       "secondary": {
         "name": "SSE Composite",
         "ticker": "000001.SS",
-        "close": NaN,
-        "pct_change": NaN,
+        "close": 3557.74,
+        "pct_change": -0.73,
         "volume_fmt": "¥0.0T"
       },
       "sparkline": [
-        3929.5
+        3902.84
       ]
     },
     "KR": {
@@ -53,15 +54,15 @@
       "primary": {
         "name": "KOSPI",
         "ticker": "^KS11",
-        "close": NaN,
-        "pct_change": NaN,
+        "close": 5246.43,
+        "pct_change": 0.44,
         "volume_fmt": "₩0.0T"
       },
       "secondary": {
         "name": "KOSDAQ",
         "ticker": "^KQ11",
-        "close": 740.53,
-        "pct_change": -0.5,
+        "close": 737.23,
+        "pct_change": -0.45,
         "volume_fmt": "₩0.0T"
       },
       "sparkline": [
@@ -69,7 +70,7 @@
         5290.34,
         5173.41,
         5223.44,
-        NaN
+        5246.43
       ]
     },
     "JP": {
@@ -78,8 +79,8 @@
       "primary": {
         "name": "Nikkei 225",
         "ticker": "^N225",
-        "close": 60196.63,
-        "pct_change": -1.34,
+        "close": 60245.04,
+        "pct_change": -0.61,
         "volume_fmt": "¥0.0T"
       },
       "secondary": {
@@ -90,10 +91,11 @@
         "volume_fmt": "¥0.0T"
       },
       "sparkline": [
-        60482.35,
         61438.76,
         61013.6,
-        60196.63
+        60196.63,
+        60615.39,
+        60245.04
       ]
     },
     "US": {
@@ -104,14 +106,14 @@
         "ticker": "^GSPC",
         "close": 7430.93,
         "pct_change": 0.71,
-        "volume_fmt": "$1.1B"
+        "volume_fmt": "$2.1B"
       },
       "secondary": {
         "name": "NASDAQ",
         "ticker": "^IXIC",
         "close": 25187.15,
         "pct_change": 0.63,
-        "volume_fmt": "$6.2B"
+        "volume_fmt": "$6.4B"
       },
       "tertiary": {
         "name": "Dow Jones",
@@ -182,23 +184,23 @@
   "fx": {
     "USD/HKD": {
       "rate": 7.84,
-      "pct_change": 0.04
+      "pct_change": 0.01
     },
     "USD/CNY": {
-      "rate": 6.67,
-      "pct_change": -0.54
+      "rate": 6.68,
+      "pct_change": -0.33
     },
     "USD/KRW": {
-      "rate": 1332.98,
-      "pct_change": -0.25
+      "rate": 1338.03,
+      "pct_change": 0.13
     },
     "USD/JPY": {
-      "rate": 161.93,
-      "pct_change": 0.2
+      "rate": 161.74,
+      "pct_change": -0.04
     },
     "EUR/USD": {
       "rate": 1.07,
-      "pct_change": -0.03
+      "pct_change": 0.34
     },
     "DXY": {
       "rate": 106.06,
@@ -310,7 +312,7 @@
           "ticker": "COIN",
           "close": 101.72,
           "pct_change": 3.55,
-          "volume": 5863513,
+          "volume": 5863500,
           "volume_fmt": "$6M",
           "longName": "Coinbase Global, Inc.",
           "industry": "Financial Data & Stock Exchanges"
@@ -319,7 +321,7 @@
           "ticker": "NOW",
           "close": 80.26,
           "pct_change": 2.79,
-          "volume": 6882609,
+          "volume": 6882600,
           "volume_fmt": "$7M",
           "longName": "ServiceNow, Inc.",
           "industry": "Software - Application"
@@ -328,7 +330,7 @@
           "ticker": "ADBE",
           "close": 209.3,
           "pct_change": 2.07,
-          "volume": 2193980,
+          "volume": 2194000,
           "volume_fmt": "$2M",
           "longName": "Adobe Inc.",
           "industry": "Software - Application"
@@ -337,7 +339,7 @@
           "ticker": "ORCL",
           "close": 120.04,
           "pct_change": 1.88,
-          "volume": 9224696,
+          "volume": 9224700,
           "volume_fmt": "$9M",
           "longName": "Oracle Corporation",
           "industry": "Software - Infrastructure"
@@ -346,7 +348,7 @@
           "ticker": "SNOW",
           "close": 298.45,
           "pct_change": 1.88,
-          "volume": 1353066,
+          "volume": 1353100,
           "volume_fmt": "$1M",
           "longName": "Snowflake Inc.",
           "industry": "Software - Application"
@@ -357,7 +359,7 @@
           "ticker": "MRVL",
           "close": 160.61,
           "pct_change": -2.41,
-          "volume": 7486107,
+          "volume": 7486100,
           "volume_fmt": "$7M",
           "longName": "Marvell Technology, Inc.",
           "industry": "Semiconductors"
@@ -366,7 +368,7 @@
           "ticker": "INTC",
           "close": 57.07,
           "pct_change": -1.6,
-          "volume": 39582188,
+          "volume": 39582200,
           "volume_fmt": "$40M",
           "longName": "Intel Corporation",
           "industry": "Semiconductors"
@@ -375,7 +377,7 @@
           "ticker": "AMAT",
           "close": 297.52,
           "pct_change": -1.52,
-          "volume": 2477731,
+          "volume": 2477700,
           "volume_fmt": "$2M",
           "longName": "Applied Materials, Inc.",
           "industry": "Semiconductor Equipment & Materials"
@@ -384,7 +386,7 @@
           "ticker": "ARM",
           "close": 184.79,
           "pct_change": -1.5,
-          "volume": 2016601,
+          "volume": 2016600,
           "volume_fmt": "$2M",
           "longName": "Arm Holdings plc",
           "industry": "Semiconductors"
@@ -393,8 +395,8 @@
           "ticker": "ASML",
           "close": 1344.54,
           "pct_change": -1.5,
-          "volume": 676226,
-          "volume_fmt": "676,226",
+          "volume": 676200,
+          "volume_fmt": "676,200",
           "longName": "ASML Holding N.V.",
           "industry": "Semiconductor Equipment & Materials"
         }
@@ -405,32 +407,74 @@
   },
   "news": [
     {
-      "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+      "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+      "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 07:27 HKT",
+      "published_hkt": "2026-12-25 14:31 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
+      "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-revenue-061825046.html?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 06:24 HKT",
+      "published_hkt": "2026-12-25 14:18 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
-      "url": "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss",
+      "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+      "url": "https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 06:20 HKT",
+      "published_hkt": "2026-12-25 12:50 HKT",
       "label": "Semiconductors"
     },
     {
-      "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning?.tsrc=rss",
+      "title": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
+      "url": "https://www.fool.com/investing/2026/12/24/treasuries-pay-5-and-schd-yields-2-98-why-own-the-dividend-etf/?.tsrc=rss",
       "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 06:17 HKT",
+      "published_hkt": "2026-12-25 12:20 HKT",
       "label": "Semiconductors"
+    },
+    {
+      "title": "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.",
+      "url": "https://www.fool.com/investing/2026/12/24/warren-buffett-compared-interest-rates-to-gravity-berkshire-hathaway-stock-still-rose-in-2022-as-the-fed-hiked-7-times/?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2026-12-25 11:50 HKT",
+      "label": "Semiconductors"
+    },
+    {
+      "title": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 11:47 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock.",
+      "url": "https://www.fool.com/investing/2026/12/24/jensen-huang-just-said-nvidia-s-chip-rental-plan-will-turn-out-fantastic-for-shareholders-here-s-where-i-stand-on-the-stock/?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2026-12-25 10:37 HKT",
+      "label": "Semiconductors"
+    },
+    {
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "url": "https://www.fool.com/investing/2026/12/24/fidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027/?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 09:05 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+      "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 08:22 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-25 07:48 HKT",
+      "label": "US Markets"
     },
     {
       "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
@@ -459,48 +503,6 @@
       "source": "Yahoo! Finance: ^GSPC News",
       "published_hkt": "2026-12-25 06:15 HKT",
       "label": "US Markets"
-    },
-    {
-      "title": "Halliburton (HAL) Outperforms Broader Market: What You Need to Know",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hal-outperforms-broader-market-221503105.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 06:15 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Dow Inc. (DOW) Laps the Stock Market: Here's Why",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-inc-dow-laps-stock-221503815.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 06:15 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Pacific Biosciences of California (PACB) Laps the Stock Market: Here's Why",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/pacific-biosciences-california-pacb-laps-221502293.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 06:15 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-astrazeneca-azn-outpaced-stock-221502222.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-25 06:15 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
-      "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 05:20 HKT",
-      "label": "Semiconductors"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-      "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-25 05:20 HKT",
-      "label": "Semiconductors"
     },
     {
       "title": "〈港股盤後〉大盤開低走高 恒指升0.46% 機器人概念與應用軟體強勢領跑",
