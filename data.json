@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T23:05:30.706049+00:00",
-  "generated_at_hkt": "2026-12-29 07:05 HKT",
+  "generated_at": "2026-12-29T07:54:43.188384+00:00",
+  "generated_at_hkt": "2026-12-29 15:54 HKT",
   "indices": {
     "HK": {
       "label": "Hong Kong",
@@ -8,22 +8,23 @@
       "primary": {
         "name": "HSI",
         "ticker": "^HSI",
-        "close": 22697.41,
-        "pct_change": 0.46,
-        "volume_fmt": "HK$1.3B"
+        "close": 22541.09,
+        "pct_change": 0.7,
+        "volume_fmt": "HK$0.0B"
       },
       "secondary": {
         "name": "HSCEI",
         "ticker": "^HSCE",
-        "close": 7748.94,
-        "pct_change": 0.55,
+        "close": 7660.67,
+        "pct_change": 0.67,
         "volume_fmt": "HK$0.0B"
       },
       "sparkline": [
-        22214.8,
         22230.68,
         22593.49,
-        22697.41
+        22697.41,
+        22383.55,
+        22541.09
       ]
     },
     "CN": {
@@ -32,19 +33,19 @@
       "primary": {
         "name": "CSI 300",
         "ticker": "000300.SS",
-        "close": 3899.96,
+        "close": 3912.01,
         "pct_change": null,
         "volume_fmt": "¥0.0T"
       },
       "secondary": {
         "name": "SSE Composite",
         "ticker": "000001.SS",
-        "close": NaN,
-        "pct_change": NaN,
+        "close": 3562.5,
+        "pct_change": 0.25,
         "volume_fmt": "¥0.0T"
       },
       "sparkline": [
-        3899.96
+        3912.01
       ]
     },
     "KR": {
@@ -53,22 +54,23 @@
       "primary": {
         "name": "KOSPI",
         "ticker": "^KS11",
-        "close": 5246.43,
-        "pct_change": 0.44,
+        "close": 5238.44,
+        "pct_change": 1.93,
         "volume_fmt": "₩0.0T"
       },
       "secondary": {
         "name": "KOSDAQ",
         "ticker": "^KQ11",
-        "close": 737.23,
-        "pct_change": -0.45,
+        "close": 761.8,
+        "pct_change": 3.27,
         "volume_fmt": "₩0.0T"
       },
       "sparkline": [
-        5290.34,
         5173.41,
         5223.44,
-        5246.43
+        5246.43,
+        5139.09,
+        5238.44
       ]
     },
     "JP": {
@@ -77,8 +79,8 @@
       "primary": {
         "name": "Nikkei 225",
         "ticker": "^N225",
-        "close": 60245.04,
-        "pct_change": -0.61,
+        "close": 60755.81,
+        "pct_change": 1.35,
         "volume_fmt": "¥0.0T"
       },
       "secondary": {
@@ -89,10 +91,11 @@
         "volume_fmt": "¥0.0T"
       },
       "sparkline": [
-        61013.6,
         60196.63,
         60615.39,
-        60245.04
+        60245.04,
+        59947.27,
+        60755.81
       ]
     },
     "US": {
@@ -103,14 +106,14 @@
         "ticker": "^GSPC",
         "close": 7418.97,
         "pct_change": -0.16,
-        "volume_fmt": "$1.9B"
+        "volume_fmt": "$3.9B"
       },
       "secondary": {
         "name": "NASDAQ",
         "ticker": "^IXIC",
         "close": 25090.63,
         "pct_change": -0.38,
-        "volume_fmt": "$7.3B"
+        "volume_fmt": "$8.0B"
       },
       "tertiary": {
         "name": "Dow Jones",
@@ -181,122 +184,122 @@
   "fx": {
     "USD/HKD": {
       "rate": 7.84,
-      "pct_change": 0.02
+      "pct_change": 0.0
     },
     "USD/CNY": {
       "rate": 6.67,
-      "pct_change": -0.51
+      "pct_change": -0.49
     },
     "USD/KRW": {
-      "rate": 1338.0,
-      "pct_change": 0.13
+      "rate": 1329.18,
+      "pct_change": -0.31
     },
     "USD/JPY": {
       "rate": 162.69,
-      "pct_change": 0.55
+      "pct_change": 0.48
     },
     "EUR/USD": {
       "rate": 1.07,
-      "pct_change": -0.02
+      "pct_change": -0.28
     },
     "DXY": {
-      "rate": 106.41,
-      "pct_change": 0.33
+      "rate": 106.43,
+      "pct_change": 0.03
     }
   },
   "movers": {
     "HK": {
       "gainers": [
         {
-          "ticker": "0762.HK",
-          "close": 5.18,
-          "pct_change": 1.27,
-          "volume": 73147090,
-          "volume_fmt": "HK$73M",
-          "longName": "China Unicom (Hong Kong) Limited",
-          "industry": "Telecom Services"
-        },
-        {
-          "ticker": "0883.HK",
-          "close": 22.08,
-          "pct_change": 1.19,
-          "volume": 50371621,
-          "volume_fmt": "HK$50M",
-          "longName": "CNOOC Limited",
-          "industry": "Oil & Gas E&P"
-        },
-        {
-          "ticker": "9618.HK",
-          "close": 108.0,
-          "pct_change": 0.84,
-          "volume": 8808177,
-          "volume_fmt": "HK$9M",
-          "longName": "JD.com, Inc.",
-          "industry": "Internet Retail"
-        },
-        {
-          "ticker": "0857.HK",
-          "close": 9.85,
-          "pct_change": 0.72,
-          "volume": 49066448,
-          "volume_fmt": "HK$49M",
-          "longName": "PetroChina Company Limited",
-          "industry": "Oil & Gas Integrated"
-        },
-        {
-          "ticker": "0003.HK",
-          "close": 7.28,
-          "pct_change": 0.69,
-          "volume": 12405887,
-          "volume_fmt": "HK$12M",
-          "longName": "The Hong Kong and China Gas Company Limited",
-          "industry": "Utilities - Regulated Gas"
-        }
-      ],
-      "losers": [
-        {
-          "ticker": "1810.HK",
-          "close": 23.94,
-          "pct_change": -5.08,
-          "volume": 153755747,
-          "volume_fmt": "HK$154M",
-          "longName": "Xiaomi Corporation",
-          "industry": "Consumer Electronics"
+          "ticker": "2628.HK",
+          "close": 23.2,
+          "pct_change": 1.75,
+          "volume": 18413186,
+          "volume_fmt": "HK$18M",
+          "longName": "China Life Insurance Company Limited",
+          "industry": "Insurance - Life"
         },
         {
           "ticker": "1211.HK",
-          "close": 55.0,
-          "pct_change": -3.51,
-          "volume": 18402738,
-          "volume_fmt": "HK$18M",
+          "close": 55.95,
+          "pct_change": 1.73,
+          "volume": 10688002,
+          "volume_fmt": "HK$11M",
           "longName": "BYD Company Limited",
           "industry": "Auto Manufacturers"
         },
         {
+          "ticker": "0027.HK",
+          "close": 31.24,
+          "pct_change": 1.56,
+          "volume": 5299622,
+          "volume_fmt": "HK$5M",
+          "longName": "Galaxy Entertainment Group Limited",
+          "industry": "Resorts & Casinos"
+        },
+        {
           "ticker": "2269.HK",
-          "close": 50.8,
-          "pct_change": -3.42,
-          "volume": 27745369,
-          "volume_fmt": "HK$28M",
+          "close": 51.5,
+          "pct_change": 1.38,
+          "volume": 31272626,
+          "volume_fmt": "HK$31M",
           "longName": "WuXi Biologics (Cayman) Inc.",
           "industry": "Biotechnology"
         },
         {
+          "ticker": "6098.HK",
+          "close": 4.69,
+          "pct_change": 1.19,
+          "volume": 2376607,
+          "volume_fmt": "HK$2M",
+          "longName": "Country Garden Services Holdings Company Limited",
+          "industry": "Real Estate Services"
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "3690.HK",
+          "close": 69.15,
+          "pct_change": -0.93,
+          "volume": 13281226,
+          "volume_fmt": "HK$13M",
+          "longName": "Meituan",
+          "industry": "Internet Retail"
+        },
+        {
           "ticker": "1177.HK",
-          "close": 6.08,
-          "pct_change": -3.34,
-          "volume": 58505228,
-          "volume_fmt": "HK$59M",
+          "close": 6.03,
+          "pct_change": -0.9,
+          "volume": 51981924,
+          "volume_fmt": "HK$52M",
           "longName": "Sino Biopharmaceutical Limited",
           "industry": "Biotechnology"
         },
         {
-          "ticker": "9988.HK",
-          "close": 81.2,
-          "pct_change": -2.93,
-          "volume": 49841738,
-          "volume_fmt": "HK$50M",
-          "longName": "Alibaba Group Holding Limited",
+          "ticker": "0700.HK",
+          "close": 349.0,
+          "pct_change": -0.8,
+          "volume": 10730144,
+          "volume_fmt": "HK$11M",
+          "longName": "Tencent Holdings Limited",
+          "industry": "Internet Content & Information"
+        },
+        {
+          "ticker": "9961.HK",
+          "close": 330.4,
+          "pct_change": -0.48,
+          "volume": 764627,
+          "volume_fmt": "764,627",
+          "longName": "Trip.com Group Limited",
+          "industry": "Travel Services"
+        },
+        {
+          "ticker": "9618.HK",
+          "close": 107.5,
+          "pct_change": -0.46,
+          "volume": 3509448,
+          "volume_fmt": "HK$4M",
+          "longName": "JD.com, Inc.",
           "industry": "Internet Retail"
         }
       ],
@@ -309,7 +312,7 @@
           "ticker": "ASML",
           "close": 1402.11,
           "pct_change": 4.28,
-          "volume": 1504687,
+          "volume": 1569500,
           "volume_fmt": "$2M",
           "longName": "ASML Holding N.V.",
           "industry": "Semiconductor Equipment & Materials"
@@ -318,7 +321,7 @@
           "ticker": "LRCX",
           "close": 185.93,
           "pct_change": 3.84,
-          "volume": 9430579,
+          "volume": 9436500,
           "volume_fmt": "$9M",
           "longName": "Lam Research Corporation",
           "industry": "Semiconductor Equipment & Materials"
@@ -327,8 +330,8 @@
           "ticker": "INTC",
           "close": 58.44,
           "pct_change": 2.4,
-          "volume": 70384115,
-          "volume_fmt": "$70M",
+          "volume": 70555700,
+          "volume_fmt": "$71M",
           "longName": "Intel Corporation",
           "industry": "Semiconductors"
         },
@@ -336,7 +339,7 @@
           "ticker": "KLAC",
           "close": 141.76,
           "pct_change": 2.28,
-          "volume": 5896162,
+          "volume": 6243000,
           "volume_fmt": "$6M",
           "longName": "KLA Corporation",
           "industry": "Semiconductor Equipment & Materials"
@@ -345,7 +348,7 @@
           "ticker": "AMAT",
           "close": 303.99,
           "pct_change": 2.17,
-          "volume": 6225309,
+          "volume": 6236000,
           "volume_fmt": "$6M",
           "longName": "Applied Materials, Inc.",
           "industry": "Semiconductor Equipment & Materials"
@@ -356,7 +359,7 @@
           "ticker": "COIN",
           "close": 98.08,
           "pct_change": -3.58,
-          "volume": 6673712,
+          "volume": 6706100,
           "volume_fmt": "$7M",
           "longName": "Coinbase Global, Inc.",
           "industry": "Financial Data & Stock Exchanges"
@@ -365,7 +368,7 @@
           "ticker": "SMCI",
           "close": 26.73,
           "pct_change": -3.43,
-          "volume": 19385145,
+          "volume": 19405300,
           "volume_fmt": "$19M",
           "longName": "Super Micro Computer, Inc.",
           "industry": "Computer Hardware"
@@ -374,7 +377,7 @@
           "ticker": "SHOP",
           "close": 175.07,
           "pct_change": -2.73,
-          "volume": 7279374,
+          "volume": 7323300,
           "volume_fmt": "$7M",
           "longName": "Shopify Inc.",
           "industry": "Software - Application"
@@ -383,7 +386,7 @@
           "ticker": "TSLA",
           "close": 385.83,
           "pct_change": -1.95,
-          "volume": 21754201,
+          "volume": 21882400,
           "volume_fmt": "$22M",
           "longName": "Tesla, Inc.",
           "industry": "Auto Manufacturers"
@@ -392,8 +395,8 @@
           "ticker": "ORCL",
           "close": 117.71,
           "pct_change": -1.94,
-          "volume": 15461955,
-          "volume_fmt": "$15M",
+          "volume": 15560900,
+          "volume_fmt": "$16M",
           "longName": "Oracle Corporation",
           "industry": "Software - Infrastructure"
         }
@@ -403,6 +406,125 @@
     }
   },
   "news": [
+    {
+      "title": "沙烏地阿勒瓦利德親王旗下公司出售逾20億美元全球股票",
+      "url": "https://hk.finance.yahoo.com/news/%E6%B2%99%E7%83%8F%E5%9C%B0%E9%98%BF%E5%8B%92%E7%93%A6%E5%88%A9%E5%BE%B7%E8%A6%AA%E7%8E%8B%E6%97%97%E4%B8%8B%E5%85%AC%E5%8F%B8%E5%87%BA%E5%94%AE%E9%80%BE20%E5%84%84%E7%BE%8E%E5%85%83%E5%85%A8%E7%90%83%E8%82%A1%E7%A5%A8-053954080.html?.tsrc=rss",
+      "source": "Yahoo! Finance: 9988.HK News",
+      "published_hkt": "2026-12-29 13:39 HKT",
+      "label": "China Tech"
+    },
+    {
+      "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2026-12-29 13:29 HKT",
+      "label": "Semiconductors"
+    },
+    {
+      "title": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
+      "url": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-29 13:20 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+      "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2026-12-29 13:20 HKT",
+      "label": "Semiconductors"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang And Wife Give Away $132M In Shares For Charity",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-jensen-huang-and-wife-give-away-132-m-in-shares-for-charity/cNdwKorRaaU?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2026-12-29 13:16 HKT",
+      "label": "Semiconductors"
+    },
+    {
+      "title": "〈焦點股〉日載板龍頭訂單排到2035年！ABF三雄齊亮燈 009828強漲逾6%",
+      "url": "https://hk.finance.yahoo.com/news/%E7%84%A6%E9%BB%9E%E8%82%A1-%E6%97%A5%E8%BC%89%E6%9D%BF%E9%BE%8D%E9%A0%AD%E8%A8%82%E5%96%AE%E6%8E%92%E5%88%B02035%E5%B9%B4-abf%E4%B8%89%E9%9B%84%E9%BD%8A%E4%BA%AE%E7%87%88-009828%E5%BC%B7%E6%BC%B2%E9%80%BE6-043611610.html?.tsrc=rss",
+      "source": "Yahoo! Finance: 9988.HK News",
+      "published_hkt": "2026-12-29 12:36 HKT",
+      "label": "China Tech"
+    },
+    {
+      "title": "《港股》恒指半日升218點  聯想、智譜炒高8%  晶片股造好",
+      "url": "https://hk.finance.yahoo.com/news/%E6%B8%AF%E8%82%A1-%E6%81%92%E6%8C%87%E5%8D%8A%E6%97%A5%E5%8D%87218%E9%BB%9E-%E8%81%AF%E6%83%B3-%E6%99%BA%E8%AD%9C%E7%82%92%E9%AB%988-%E6%99%B6%E7%89%87%E8%82%A1%E9%80%A0%E5%A5%BD-042745080.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^HSI News",
+      "published_hkt": "2026-12-29 12:27 HKT",
+      "label": "Asia Markets"
+    },
+    {
+      "title": "《半日速報》恆指半日收報22,602點 升218點; 恆生科技指數半日收報3,550點 升54點 智譜升逾8% 中遠海控、中遠海運港口創新高",
+      "url": "https://hk.finance.yahoo.com/news/%E5%8D%8A%E6%97%A5%E9%80%9F%E5%A0%B1-%E6%81%86%E6%8C%87%E5%8D%8A%E6%97%A5%E6%94%B6%E5%A0%B122-602%E9%BB%9E-%E5%8D%87218%E9%BB%9E-%E6%81%86%E7%94%9F%E7%A7%91%E6%8A%80%E6%8C%87%E6%95%B8%E5%8D%8A%E6%97%A5%E6%94%B6%E5%A0%B13-041203250.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^HSI News",
+      "published_hkt": "2026-12-29 12:12 HKT",
+      "label": "Asia Markets"
+    },
+    {
+      "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+      "url": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2026-12-29 11:50 HKT",
+      "label": "Semiconductors"
+    },
+    {
+      "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+      "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-29 11:03 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks — DIA, IONQ, USAR, AZN In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-cuba-attacks-fed-minutes-santa-rally/cNdwgGTRaaA?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-29 10:59 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+      "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2026-12-29 10:45 HKT",
+      "label": "Semiconductors"
+    },
+    {
+      "title": "《港股》恒指高開168點  阿里、騰訊升逾1%  智譜彈逾3%",
+      "url": "https://hk.finance.yahoo.com/news/%E6%B8%AF%E8%82%A1-%E6%81%92%E6%8C%87%E9%AB%98%E9%96%8B168%E9%BB%9E-%E9%98%BF%E9%87%8C-%E9%A8%B0%E8%A8%8A%E5%8D%87%E9%80%BE1-%E6%99%BA%E8%AD%9C%E5%BD%88%E9%80%BE3-013520573.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^HSI News",
+      "published_hkt": "2026-12-29 09:35 HKT",
+      "label": "Asia Markets"
+    },
+    {
+      "title": "郭思治：大市暫處大幅反彈後之消化中",
+      "url": "https://hk.finance.yahoo.com/news/%E9%83%AD%E6%80%9D%E6%B2%BB-%E5%A4%A7%E5%B8%82%E6%9A%AB%E8%99%95%E5%A4%A7%E5%B9%85%E5%8F%8D%E5%BD%88%E5%BE%8C%E4%B9%8B%E6%B6%88%E5%8C%96%E4%B8%AD-012619052.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^HSI News",
+      "published_hkt": "2026-12-29 09:26 HKT",
+      "label": "Asia Markets"
+    },
+    {
+      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+      "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2026-12-29 09:20 HKT",
+      "label": "Semiconductors"
+    },
+    {
+      "title": "Options Trader Quits Their $100K-a-Year Job Cleaning Sewage Pipes After Making $200K in Two Weeks. Now They Want to Start a BBQ Business",
+      "url": "https://finance.yahoo.com/markets/options/articles/options-trader-quits-100k-job-000006158.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-29 08:00 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Is It Too Late to Buy VOO? History Has Good and Bad News for Investors.",
+      "url": "https://www.fool.com/investing/2026/12/28/is-it-too-late-to-buy-voo-history-has-good-and-bad-news-for-investors/?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2026-12-29 07:41 HKT",
+      "label": "US Markets"
+    },
     {
       "title": "Stock market sinks after U.S. airstrikes against Cuba",
       "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
@@ -418,87 +540,10 @@
       "label": "US Markets"
     },
     {
-      "title": "Opera Limited (OPRA): A 77% Upside Target at 9.8x Earnings, With E-Commerce Slowing",
-      "url": "https://finance.yahoo.com/technology/ai/articles/opera-limited-opra-77-upside-221131523.html?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-29 06:11 HKT",
-      "label": "Semiconductors"
-    },
-    {
-      "title": "Monday.com (MNDY): $36 Million in AI ARR as Growth Slows to the High Teens",
-      "url": "https://finance.yahoo.com/technology/ai/articles/monday-com-mndy-36-million-221122632.html?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-29 06:11 HKT",
-      "label": "Semiconductors"
-    },
-    {
-      "title": "Penguin Solutions (PENG): Revenue Up 68% and a 104% Upside Target, Tied to the Memory Cycle",
-      "url": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-peng-revenue-68-221113944.html?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-29 06:11 HKT",
-      "label": "Semiconductors"
-    },
-    {
-      "title": "Innodata (INOD): Two Customers Making Up 74% of Revenue Of The Data Engineering Company",
-      "url": "https://finance.yahoo.com/technology/ai/articles/innodata-inod-two-customers-making-221102068.html?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-29 06:11 HKT",
-      "label": "Semiconductors"
-    },
-    {
       "title": "Bruker's Sales Haven't Caught Up With Its Stock",
       "url": "https://www.trefis.com/stock/brkr/articles/638979/bruker-s-sales-haven-t-caught-up-with-its-stock/2026-12-28?.tsrc=rss",
       "source": "Yahoo! Finance: ^GSPC News",
       "published_hkt": "2026-12-29 06:09 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Update: Big-Tech Wobble Pushes US Equity Indexes Lower After Trump Acquiesces to Chip Control Legislation",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-wobble-pushes-us-215828643.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-29 05:58 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "The bull market looks strong, but an earnings shock could send stocks tumbling",
-      "url": "https://finance.yahoo.com/markets/article/the-bull-market-looks-strong-but-an-earnings-shock-could-send-stocks-tumbling-212800122.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-29 05:28 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
-      "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-29 05:16 HKT",
-      "label": "Semiconductors"
-    },
-    {
-      "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
-      "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2026-12-29 04:45 HKT",
-      "label": "Semiconductors"
-    },
-    {
-      "title": "Update: US Equity Indexes Fall as Big Tech Wobbles After Trump Clears Path for Chip Controls",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-big-202243078.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-29 04:22 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
-      "url": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-29 04:06 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "SCHD Is Beating the S&P 500 by the Most Since It Launched",
-      "url": "https://247wallst.com/investing/2026/12/28/schd-is-beating-the-sp-500-by-the-most-since-it-launched/?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2026-12-29 03:32 HKT",
       "label": "US Markets"
     },
     {
@@ -544,59 +589,17 @@
       "label": "Asia Markets"
     },
     {
-      "title": "《港股》恒指半日跌235點 晶片、AI股及汽車股承壓  電訊股逆市向好",
-      "url": "https://hk.finance.yahoo.com/news/%E6%B8%AF%E8%82%A1-%E6%81%92%E6%8C%87%E5%8D%8A%E6%97%A5%E8%B7%8C235%E9%BB%9E-%E6%99%B6%E7%89%87-ai%E8%82%A1%E5%8F%8A%E6%B1%BD%E8%BB%8A%E8%82%A1%E6%89%BF%E5%A3%93-%E9%9B%BB%E8%A8%8A%E8%82%A1%E9%80%86%E5%B8%82%E5%90%91%E5%A5%BD-044123261.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^HSI News",
-      "published_hkt": "2026-12-28 12:41 HKT",
-      "label": "Asia Markets"
-    },
-    {
       "title": "《半日速報》恆指跌235點; 恆生科技指數跌90點 小米集團跌逾4% 中遠海運港口、招商局港口、中遠海控創新高",
       "url": "https://hk.finance.yahoo.com/news/%E5%8D%8A%E6%97%A5%E9%80%9F%E5%A0%B1-%E6%81%86%E6%8C%87%E8%B7%8C235%E9%BB%9E-%E6%81%86%E7%94%9F%E7%A7%91%E6%8A%80%E6%8C%87%E6%95%B8%E8%B7%8C90%E9%BB%9E-%E5%B0%8F%E7%B1%B3%E9%9B%86%E5%9C%98%E8%B7%8C%E9%80%BE4-%E4%B8%AD%E9%81%A0%E6%B5%B7%E9%81%8B%E6%B8%AF%E5%8F%A3-041202347.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^HSI News",
+      "source": "Yahoo! Finance: 9988.HK News",
       "published_hkt": "2026-12-28 12:12 HKT",
-      "label": "Asia Markets"
-    },
-    {
-      "title": "財律指揮｜寒冬殺到旺季現 息率近七厘 波司登可攻可守｜曲鳴",
-      "url": "https://hk.finance.yahoo.com/news/%E8%B2%A1%E5%BE%8B%E6%8C%87%E6%8F%AE-%E5%AF%92%E5%86%AC%E6%AE%BA%E5%88%B0%E6%97%BA%E5%AD%A3%E7%8F%BE-%E6%81%AF%E7%8E%87%E8%BF%91%E4%B8%83%E5%8E%98-%E6%B3%A2%E5%8F%B8%E7%99%BB%E5%8F%AF%E6%94%BB%E5%8F%AF%E5%AE%88-%E6%9B%B2%E9%B3%B4-020000181.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^HSI News",
-      "published_hkt": "2026-12-28 10:00 HKT",
-      "label": "Asia Markets"
-    },
-    {
-      "title": "郭思治：大市已初呈回穩訊號  但動力稍不配",
-      "url": "https://hk.finance.yahoo.com/news/%E9%83%AD%E6%80%9D%E6%B2%BB-%E5%A4%A7%E5%B8%82%E5%B7%B2%E5%88%9D%E5%91%88%E5%9B%9E%E7%A9%A9%E8%A8%8A%E8%99%9F-%E4%BD%86%E5%8B%95%E5%8A%9B%E7%A8%8D%E4%B8%8D%E9%85%8D-015442174.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^HSI News",
-      "published_hkt": "2026-12-28 09:54 HKT",
-      "label": "Asia Markets"
+      "label": "China Tech"
     },
     {
       "title": "網店上架｜LV傳調整內地業務 推更多「親民價」商品 或放上「天貓」網購",
       "url": "https://hk.finance.yahoo.com/news/%E7%B6%B2%E5%BA%97%E4%B8%8A%E6%9E%B6-lv%E5%82%B3%E8%AA%BF%E6%95%B4%E5%85%A7%E5%9C%B0%E6%A5%AD%E5%8B%99-%E6%8E%A8%E6%9B%B4%E5%A4%9A-%E8%A6%AA%E6%B0%91%E5%83%B9-%E5%95%86%E5%93%81-050000596.html?.tsrc=rss",
       "source": "Yahoo! Finance: 9988.HK News",
       "published_hkt": "2026-12-24 13:00 HKT",
-      "label": "China Tech"
-    },
-    {
-      "title": "《半日速報》恆指半日收報22,697點 升103點; 恆生科技指數半日收報3,621點 升29點 MINIMAX-W升逾7% 美的集團、晶苑國際、中遠海運港口創新高",
-      "url": "https://hk.finance.yahoo.com/news/%E5%8D%8A%E6%97%A5%E9%80%9F%E5%A0%B1-%E6%81%86%E6%8C%87%E5%8D%8A%E6%97%A5%E6%94%B6%E5%A0%B122-697%E9%BB%9E-%E5%8D%87103%E9%BB%9E-%E6%81%86%E7%94%9F%E7%A7%91%E6%8A%80%E6%8C%87%E6%95%B8%E5%8D%8A%E6%97%A5%E6%94%B6%E5%A0%B13-041202825.html?.tsrc=rss",
-      "source": "Yahoo! Finance: 9988.HK News",
-      "published_hkt": "2026-12-24 12:12 HKT",
-      "label": "China Tech"
-    },
-    {
-      "title": "金鼎金融科技(08279.HK)獲批轉主板上市  持續深化與金交所戰略合作",
-      "url": "https://hk.finance.yahoo.com/news/%E9%87%91%E9%BC%8E%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80-08279-hk-%E7%8D%B2%E6%89%B9%E8%BD%89%E4%B8%BB%E6%9D%BF%E4%B8%8A%E5%B8%82-%E6%8C%81%E7%BA%8C%E6%B7%B1%E5%8C%96%E8%88%87%E9%87%91%E4%BA%A4%E6%89%80%E6%88%B0%E7%95%A5%E5%90%88%E4%BD%9C-020128762.html?.tsrc=rss",
-      "source": "Yahoo! Finance: 9988.HK News",
-      "published_hkt": "2026-12-24 10:01 HKT",
-      "label": "China Tech"
-    },
-    {
-      "title": "港股通中芯淨流出9.86億港元",
-      "url": "https://hk.finance.yahoo.com/news/%E6%B8%AF%E8%82%A1%E9%80%9A%E4%B8%AD%E8%8A%AF%E6%B7%A8%E6%B5%81%E5%87%BA9-86%E5%84%84%E6%B8%AF%E5%85%83-102501733.html?.tsrc=rss",
-      "source": "Yahoo! Finance: 9988.HK News",
-      "published_hkt": "2026-12-23 18:25 HKT",
       "label": "China Tech"
     }
   ]
