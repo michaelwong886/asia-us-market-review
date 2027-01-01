@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:28:47.490467+00:00",
-  "generated_at_hkt": "2027-01-01 09:28 HKT",
+  "generated_at": "2027-01-01T07:53:45.189579+00:00",
+  "generated_at_hkt": "2027-01-01 15:53 HKT",
   "indices": {
     "HK": {
       "label": "Hong Kong",
@@ -8,22 +8,23 @@
       "primary": {
         "name": "HSI",
         "ticker": "^HSI",
-        "close": 22723.81,
-        "pct_change": 1.01,
-        "volume_fmt": "HK$2.6B"
+        "close": 22773.48,
+        "pct_change": 0.22,
+        "volume_fmt": "HK$2.0B"
       },
       "secondary": {
         "name": "HSCEI",
         "ticker": "^HSCE",
-        "close": 7732.12,
-        "pct_change": 1.12,
+        "close": 7753.47,
+        "pct_change": 0.28,
         "volume_fmt": "HK$0.0B"
       },
       "sparkline": [
         22697.41,
         22383.55,
         22496.09,
-        22723.81
+        22723.81,
+        22773.48
       ]
     },
     "CN": {
@@ -39,8 +40,8 @@
       "secondary": {
         "name": "SSE Composite",
         "ticker": "000001.SS",
-        "close": NaN,
-        "pct_change": NaN,
+        "close": 3610.97,
+        "pct_change": 0.76,
         "volume_fmt": "¥0.0T"
       },
       "sparkline": [
@@ -105,14 +106,14 @@
         "ticker": "^GSPC",
         "close": 7265.61,
         "pct_change": -0.9,
-        "volume_fmt": "$2.1B"
+        "volume_fmt": "$4.3B"
       },
       "secondary": {
         "name": "NASDAQ",
         "ticker": "^IXIC",
         "close": 24493.17,
         "pct_change": -0.96,
-        "volume_fmt": "$5.9B"
+        "volume_fmt": "$6.9B"
       },
       "tertiary": {
         "name": "Dow Jones",
@@ -134,50 +135,50 @@
     "AI / Chips": {
       "anchor": "SOXX",
       "markets": "US/HK/KR",
-      "close": NaN,
-      "pct_change": NaN
+      "close": 135.67,
+      "pct_change": -1.56
     },
     "CN Internet": {
       "anchor": "KWEB",
       "markets": "HK/CN",
-      "close": NaN,
-      "pct_change": NaN
+      "close": 21.72,
+      "pct_change": 0.74
     },
     "EV / Battery": {
       "anchor": "LIT",
       "markets": "CN/US",
-      "close": NaN,
-      "pct_change": NaN
+      "close": 55.54,
+      "pct_change": 1.29
     },
     "Robotics": {
       "anchor": "ROBO",
       "markets": "JP/CN",
-      "close": NaN,
-      "pct_change": NaN
+      "close": 70.27,
+      "pct_change": -0.58
     },
     "Clean Energy": {
       "anchor": "ICLN",
       "markets": "US/CN",
-      "close": NaN,
-      "pct_change": NaN
+      "close": 14.66,
+      "pct_change": -0.48
     },
     "Biotech": {
       "anchor": "XBI",
       "markets": "US/HK/KR",
-      "close": NaN,
-      "pct_change": NaN
+      "close": 152.01,
+      "pct_change": -0.41
     },
     "Financials": {
       "anchor": "XLF",
       "markets": "US/HK/KR",
-      "close": NaN,
-      "pct_change": NaN
+      "close": 54.9,
+      "pct_change": -0.96
     },
     "Defence": {
       "anchor": "ITA",
       "markets": "US/KR",
-      "close": NaN,
-      "pct_change": NaN
+      "close": 73.43,
+      "pct_change": -1.87
     }
   },
   "fx": {
@@ -186,24 +187,24 @@
       "pct_change": 0.02
     },
     "USD/CNY": {
-      "rate": 6.71,
-      "pct_change": 0.0
+      "rate": 6.66,
+      "pct_change": -0.6
     },
     "USD/KRW": {
-      "rate": 1333.61,
-      "pct_change": 0.23
+      "rate": 1326.8,
+      "pct_change": -0.51
     },
     "USD/JPY": {
-      "rate": 162.43,
-      "pct_change": -0.19
+      "rate": 162.55,
+      "pct_change": 0.08
     },
     "EUR/USD": {
       "rate": 1.06,
-      "pct_change": -0.3
+      "pct_change": -0.43
     },
     "DXY": {
-      "rate": 107.45,
-      "pct_change": 0.42
+      "rate": 107.44,
+      "pct_change": 0.41
     }
   },
   "movers": {
@@ -306,13 +307,133 @@
       "screener_note": "Last trading day data"
     },
     "US": {
-      "gainers": [],
-      "losers": [],
+      "gainers": [
+        {
+          "ticker": "SNOW",
+          "close": 312.8,
+          "pct_change": 1.93,
+          "volume": 4013400,
+          "volume_fmt": "$4M",
+          "longName": "Snowflake Inc.",
+          "industry": "Software - Application"
+        },
+        {
+          "ticker": "CVX",
+          "close": 215.87,
+          "pct_change": 1.29,
+          "volume": 12624200,
+          "volume_fmt": "$13M",
+          "longName": "Chevron Corporation",
+          "industry": "Oil & Gas Integrated"
+        },
+        {
+          "ticker": "COIN",
+          "close": 94.46,
+          "pct_change": 1.24,
+          "volume": 7548800,
+          "volume_fmt": "$8M",
+          "longName": "Coinbase Global, Inc.",
+          "industry": "Financial Data & Stock Exchanges"
+        },
+        {
+          "ticker": "ACN",
+          "close": 234.04,
+          "pct_change": 1.21,
+          "volume": 2809200,
+          "volume_fmt": "$3M",
+          "longName": "Accenture plc",
+          "industry": "Information Technology Services"
+        },
+        {
+          "ticker": "XOM",
+          "close": 163.73,
+          "pct_change": 1.19,
+          "volume": 22163400,
+          "volume_fmt": "$22M",
+          "longName": "ExxonMobil Holdings Corporation",
+          "industry": "Oil & Gas Integrated"
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "GE",
+          "close": 340.96,
+          "pct_change": -2.98,
+          "volume": 3675100,
+          "volume_fmt": "$4M",
+          "longName": "GE Aerospace",
+          "industry": "Aerospace & Defense"
+        },
+        {
+          "ticker": "MU",
+          "close": 680.03,
+          "pct_change": -2.61,
+          "volume": 26664600,
+          "volume_fmt": "$27M",
+          "longName": "Micron Technology, Inc.",
+          "industry": "Semiconductors"
+        },
+        {
+          "ticker": "HON",
+          "close": 227.27,
+          "pct_change": -2.55,
+          "volume": 1250600,
+          "volume_fmt": "$1M",
+          "longName": "Honeywell International Inc.",
+          "industry": "Conglomerates"
+        },
+        {
+          "ticker": "SHOP",
+          "close": 172.11,
+          "pct_change": -2.24,
+          "volume": 6473900,
+          "volume_fmt": "$6M",
+          "longName": "Shopify Inc.",
+          "industry": "Software - Application"
+        },
+        {
+          "ticker": "CSCO",
+          "close": 134.31,
+          "pct_change": -2.23,
+          "volume": 23173700,
+          "volume_fmt": "$23M",
+          "longName": "Cisco Systems, Inc.",
+          "industry": "Communication Equipment"
+        }
+      ],
       "is_friday_fallback": false,
       "screener_note": "Last trading day data"
     }
   },
   "news": [
+    {
+      "title": "Our five-step guide to smart investing in 2027",
+      "url": "https://uk.finance.yahoo.com/news/five-step-guide-smart-investing-060000352.html?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2027-01-01 14:00 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There.",
+      "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-is-showing-something-it-has-shown-only-4-other-times-in-almost-a-century-history-says-how-stocks-fared-from-there/?.tsrc=rss",
+      "source": "Yahoo! Finance: ^GSPC News",
+      "published_hkt": "2027-01-01 10:57 HKT",
+      "label": "US Markets"
+    },
+    {
+      "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2027-01-01 10:30 HKT",
+      "label": "Semiconductors"
+    },
+    {
+      "title": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "source": "Yahoo! Finance: NVDA News",
+      "published_hkt": "2027-01-01 09:30 HKT",
+      "label": "Semiconductors"
+    },
     {
       "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
       "url": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss",
@@ -349,13 +470,6 @@
       "label": "Semiconductors"
     },
     {
-      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-      "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2027-01-01 06:36 HKT",
-      "label": "Semiconductors"
-    },
-    {
       "title": "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-vici-properties-inc-vici-221505580.html?.tsrc=rss",
       "source": "Yahoo! Finance: ^GSPC News",
@@ -389,27 +503,6 @@
       "source": "Yahoo! Finance: ^GSPC News",
       "published_hkt": "2027-01-01 06:15 HKT",
       "label": "US Markets"
-    },
-    {
-      "title": "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-pacific-biosciences-california-pacb-221504044.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2027-01-01 06:15 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
-      "source": "Yahoo! Finance: ^GSPC News",
-      "published_hkt": "2027-01-01 06:15 HKT",
-      "label": "US Markets"
-    },
-    {
-      "title": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss",
-      "source": "Yahoo! Finance: NVDA News",
-      "published_hkt": "2027-01-01 05:45 HKT",
-      "label": "Semiconductors"
     },
     {
       "title": "〈2026封關〉BBU升溫電池股卻全倒 AES-KY年跌47.7% 新普跌20.8%",
